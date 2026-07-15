@@ -1,0 +1,1 @@
+This prototype demonstrates trustworthy AI implementation for financial security analytics through feature engineering, anomaly modeling, supervised prediction, and reproducible experiments.
